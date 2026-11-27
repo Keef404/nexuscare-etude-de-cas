@@ -1,6 +1,6 @@
 # NexusCare : étude de cas
 
-> **En attente de confirmation : ne pas publier.** Brouillon d'étude de cas, sans code source.
+> Étude de cas d'un projet d'équipe, publiée avec l'accord des coéquipiers. Ce dépôt ne contient aucun code source.
 
 > **English summary.** Case study of a team project: a collaborative medical videoconferencing platform with AI-assisted reporting, developed around the NEXUS AI Innovation Lab for Health. No source code is included here.
 
@@ -10,7 +10,7 @@ Projet de BUT Informatique 3e année, IUT de Créteil-Vitry (UPEC), 2026. Platef
 
 ## Ma contribution (en équipe)
 
-J'ai participé, avec l'équipe, aux volets suivants :
+J'ai fortement participé, au sein de l'équipe, aux volets suivants :
 
 - back-end et base de données ;
 - interface web ;
