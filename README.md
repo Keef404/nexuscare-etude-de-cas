@@ -1,6 +1,6 @@
 # NexusCare : étude de cas
 
-> Étude de cas d'un projet d'équipe, publiée avec l'accord des coéquipiers. Ce dépôt ne contient aucun code source.
+> **En attente de confirmation : ne pas publier.** Brouillon d'étude de cas, sans code source.
 
 > **English summary.** Case study of a team project: a collaborative medical videoconferencing platform with AI-assisted reporting, developed around the NEXUS AI Innovation Lab for Health. No source code is included here.
 
